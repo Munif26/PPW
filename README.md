@@ -137,13 +137,12 @@ docker compose up --build -d
 docker compose ps
 ```
 
-Buka `http://localhost:9019`. Port `9019` adalah nilai awal pada konfigurasi
-ini karena port tersebut belum muncul pada daftar teman yang diberikan;
-pastikan nilainya sesuai port yang ditetapkan untuk akunmu. Untuk mengubahnya,
-set `APP_PORT` sebelum menjalankan Compose, misalnya:
+Buka `http://localhost:9031`. Port default untuk proyek ini adalah `9031`,
+melanjutkan urutan port setelah daftar teman yang diberikan. Jika perlu
+mengubahnya, set `APP_PORT` sebelum menjalankan Compose, misalnya:
 
 ```powershell
-$env:APP_PORT = "9020"
+$env:APP_PORT = "9032"
 docker compose up --build -d
 ```
 

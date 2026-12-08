@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     restart: unless-stopped
     ports:
-      - "${APP_PORT:-9019}:8501"
+      - "${APP_PORT:-9031}:8501"
     environment:
       TZ: Asia/Jakarta
     volumes:
