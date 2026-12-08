@@ -1,0 +1,15 @@
+services:
+  ppw:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-9019}:8501"
+    environment:
+      TZ: Asia/Jakarta
+    volumes:
+      - smart-parking-results:/app/Network Analiysis dari referensi/1_skrip_python/hasil_smart_parking
+
+volumes:
+  smart-parking-results:

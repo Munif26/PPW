@@ -6,3 +6,6 @@ scikit-learn==1.9.1
 Sastrawi
 requests
 beautifulsoup4
+matplotlib
+networkx
+streamlit-agraph==0.0.45

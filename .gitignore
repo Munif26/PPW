@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+**/__pycache__/
+**/*.py[cod]
+**/cache/
+**/pdfs/
+**/*.pdf
+**/hasil_slr/
+**/hasil_gabungan.csv
+**/hasil_smart_parking/abstrak_kosong.csv
+**/hasil_smart_parking/scopus_mentah.csv
+**/hasil_smart_parking/hasil_rayyan.ris

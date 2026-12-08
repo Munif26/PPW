@@ -1,0 +1,455 @@
+﻿id,label,corpus_citing_articles,degree,weighted_degree
+J18f093f60f3c9a7d,IEEE Transactions on Intelligent Transportation Systems,14,246,305
+Je22dfb01a00b99a1,Sensors,16,216,303
+J8a4384c5fa0bc397,IEEE Access,16,217,277
+J5119708e8f039f5b,Procedia Computer Science,9,189,235
+J097b6aae42db046f,IEEE Transactions on Circuits and Systems for Video Technology,7,146,170
+Ja848a87fec458f1f,Electronics,6,134,168
+J93112796882f0bfb,arXiv,9,121,160
+J8f8ee3111c0ad9d2,IEEE Transactions on Pattern Analysis and Machine Intelligence,8,131,157
+Jd3b49cb25aa06e13,Expert Systems with Applications,9,125,148
+J68752bdefec3bc3a,IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings,7,107,142
+J91c1c3deefb9a997,Multimedia Tools and Applications,5,121,141
+J38e8aef480c925ff,Computers & Electrical Engineering,5,124,139
+Jcaed1baf6ef30559,IEEE Transactions on Image Processing,4,110,130
+J72ff44237a0c7cfa,Lecture notes in computer science,6,100,128
+Jbcc0967d0cefb77b,"Computers, materials & continua/Computers, materials & continua (Print)",6,110,127
+J5e801cb4f2408e25,Lecture notes in networks and systems,5,113,126
+Jd42fb49acfc1ab2f,Sustainable Cities and Society,4,101,117
+J5c8cba56f3eea1f9,International Conference on Education Technology and Computer,3,107,116
+J62976fdb24a0b4cf,IET Intelligent Transport Systems,4,96,112
+J9bc6a81ad67fd539,Lecture notes in electrical engineering,4,99,112
+J57c61267e4697773,Elsevier eBooks,5,101,111
+J28a458a82729db27,IEEE Intelligent Transportation Systems Magazine,4,93,108
+J43029a964b518f9c,Sustainability,4,91,105
+J14f49b171ea40d25,IEEE Transactions on Neural Networks and Learning Systems,3,90,99
+J790e6f8393ad5bd2,Scientific Reports,6,87,97
+J0238ef5565059e2b,SSRN Electronic Journal,4,81,88
+Ja55439bdfe1e621a,IEEE Internet of Things Journal,4,74,82
+J2f72ee8220509aed,Journal of Computer and Communications,2,72,79
+Jc039d43a640080ee,Journal of King Saud University - Computer and Information Sciences,3,73,78
+J05dfa7878de285f5,Springer eBooks,3,74,77
+J8f2b3873d4eab3d3,"International Conference on Electronics, Communication and Aerospace Technology (ICECA)",4,76,76
+J7122ba86ea034848,Applied Sciences,4,66,74
+J521f6c2bb66a0f82,Wiley eBooks,2,73,74
+J6f99c70a1a58c425,Advances in intelligent systems and computing,2,68,73
+Jaf1bcc252495df4f,International Conference on Intelligent Computing and Control Systems (ICICCS),7,64,70
+J37f3f96d55574566,Transportation Research Part A Policy and Practice,3,67,68
+Jca8d14936ac42580,Ain Shams Engineering Journal,2,66,68
+Jd3a223b8cbf4a9d9,Energies,2,64,67
+Jec83a2f34343e589,Internet of Things and Cyber-Physical Systems,3,60,66
+J93d8956c236e55d6,ACM Transactions on Internet Technology,2,58,64
+J7cf05e9418a46af0,Future Generation Computer Systems,2,63,64
+J6f94f5f329cd11fb,IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS),2,58,64
+J48270fe8005de18a,International Conference on Advanced Information Networking and Applications Workshops (WAINA),2,58,64
+J0499d4453cee3a31,Vehicle Navigation and Information Systems Conference (VNIS),2,58,64
+J703017a48dcc43d8,Smart Cities,3,58,62
+Je86f32198f097f6c,International Conference on Computer Applications & Information Security (ICCAIS),4,57,61
+J64aade66ed9bff44,IEEE/CVF International Conference on Computer Vision (ICCV),2,56,60
+Jdfd9a66387961846,Journal of Sensors,2,55,59
+J8af722df504ba0b8,Transportation research procedia,3,54,58
+J035b1212a3e91bab,HCT Information Technology Trends (ITT),2,57,58
+J159947825436fdaa,IEEE Transactions on Parallel and Distributed Systems,2,57,58
+J9f73fbb790977b57,Proceedings of the IEEE,3,56,57
+J7f3be9db87be10de,IEEE Open Journal of Intelligent Transportation Systems,2,56,57
+J8565174f0f108681,Measurement Sensors,2,54,57
+J374fddb60bf049b1,Communications in computer and information science,3,52,56
+Jedfb17c9527dc5f4,PeerJ Computer Science,2,53,56
+J7012cafb397ad4a5,IEEE Communications Magazine,3,52,55
+J7ab50ed714ab706b,Future Internet,2,55,55
+J2605334d40042aea,ROSA P,2,52,55
+J862eaa136ca0ea5f,International Conference on Information Management and Technology (ICIMTech),2,53,53
+J2af8baa4313b15ff,IOP Conference Series Materials Science and Engineering,2,48,51
+J26bf0243e4a57d1d,Neural Computation,2,44,51
+Jad55356ce01c61c0,Transport Policy,2,44,51
+J34c1b19c8c26b5d0,International Conference on Business and Industrial Research (ICBIR),3,46,50
+J8f7dc52f9be5e41d,International Conference on Advanced Communication Technology,2,48,49
+J1007613810574e78,Materials Today Proceedings,3,44,48
+J5a45fe9fb398b0ac,neural information processing systems,2,44,48
+J25a7571872e8ac2e,The Journal of Supercomputing,2,45,46
+J057c6e117c7fa491,Annals of Translational Medicine,1,46,46
+Jc737ab267708761a,BENTHAM SCIENCE PUBLISHERS eBooks,1,46,46
+Jf801d0c92c604ab3,Cluster Computing,1,46,46
+J1dee5f8813df8adc,Complex & Intelligent Systems,1,46,46
+J5b7a688408d4f8cc,Current Urban Studies,1,46,46
+Jf095476f2ca23283,Engineering Applications of Artificial Intelligence,1,46,46
+Jee696a0780276def,"IEEE Conference on Systems, Process and Control",1,46,46
+Jb96f033ef8e7e22c,IEEE International Conference on Cognitive Computing (ICCC),1,46,46
+Jb255ed25a983b27c,IFIP advances in information and communication technology,1,46,46
+J81423327fdd53d82,International Conference on Artificial Intelligence for Internet of Things (AIIoT),1,46,46
+Jb7a9ccaf21fd8273,International Conference on Computational Intelligence and Knowledge Economy (ICCIKE),1,46,46
+Jc4f7ebf600699cca,International Conference on Signal Processing and Information Security (ICSPIS),1,46,46
+J3c68bb68e4447ec7,International Conference on Signal Processing and Integrated Networks (SPIN),1,46,46
+Ja811841db350f7ff,International Conference on Technological Advancements and Innovations (ICTAI),1,46,46
+J4ffb31ad9960d32c,International Journal of Computing and Digital Systems,1,46,46
+J23831cb934ef079b,International Journal of Intelligent Systems and Applications in Engineering,1,46,46
+J6d562a9b0a305dad,International Journal of Network Management,1,46,46
+Jb51a235789b23348,International Symposium of Asian Control Association on Intelligent Robotics and Industrial Automation (IRIA),1,46,46
+Jcb689cafcf13084e,International Symposium on Computational and Business Intelligence (ISCBI),1,46,46
+Jd83e0a7a0c57c5b0,TechRxiv,1,46,46
+Jc9b87872c13a05d3,Vehicles,1,46,46
+Je012d0b1cc7133b7,Zenodo (CERN European Organization for Nuclear Research),1,46,46
+Jedb0715122b27671,International Conference on Frontiers of Information Technology (FIT),2,43,45
+J80726df61528023c,Wireless Personal Communications,2,43,45
+J35dabc17fd3c323c,Neurocomputing,2,40,43
+Jb6c85fca103f536d,International Journal of Advanced Computer Science and Applications,3,40,42
+Jb00174fc404f6446,International Conference on Information and Communication Technology Convergence (ICTC),2,38,42
+Jc7a245b91750ccf1,International Journal for Research in Applied Science and Engineering Technology,2,38,42
+J14ced5b5f1ca7989,International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,2,40,42
+J9ddc49f4a5ed5abb,Nature Sustainability,2,38,42
+Jf263db315c41c06f,Regional Science and Urban Economics,2,38,42
+J92bd26e55d59be72,Transport Reviews,2,38,42
+J37db088143ef5d1c,Procedia - Social and Behavioral Sciences,2,41,41
+Je96e46a997c63149,International Conference on Informatics and Computing (ICIC),2,40,40
+Jb38b84bba953b0cc,Case Studies in Thermal Engineering,1,40,40
+J405800950e178cb5,CERN Document Server (European Organization for Nuclear Research),1,40,40
+J9fff2d310ad659f6,Complexity,1,40,40
+J800bc9f271a34427,Computer Communications,1,40,40
+J1de9676bedd3825b,IEEE Global Conference on Consumer Electronics (GCCE),1,40,40
+Jb94cc466998bc7e3,IEEE International Conference on Intelligent Transportation Systems (ITSC),1,40,40
+J9455ef08bdc10698,IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops),1,40,40
+J3ee7218336d9ede0,IEEE Transactions on Dependable and Secure Computing,1,40,40
+Je5b1aaba460d2d14,Image and Vision Computing,1,40,40
+J23e3c2382f51a2e2,"International Conference on Advances in Computing, Communication and Applied Informatics (ACCAI)",1,40,40
+Jd2ec2cae9ddfa50c,"International Conference on Advances in Computing, Communication Control and Networking (ICAC3N)",1,40,40
+J922412214d033993,"International Conference on Communication, Computing and Internet of Things (IC3IoT)",1,40,40
+Jc1aa64bfa3ef561b,International Conference on Computer Communication and Informatics (ICCCI),1,40,40
+Je5d4d8ee3a6166bb,International Conference on Computing Networking and Informatics (ICCNI),1,40,40
+J2c33a09200f25de4,"International Conference on Computing, Communication, and Intelligent Systems (ICCCIS)",1,40,40
+J0004de2c46459f2a,International Conference Radioelektronika,1,40,40
+J61b5c4e4aebe27ae,International Journal of Applied Information Systems,1,40,40
+J7b025386f64a19ac,International Journal of Research in Engineering and Technology,1,40,40
+J60e76a4b205bbff5,Journal of Computing Research and Innovation,1,40,40
+J07a92459040180e1,Lecture notes in intelligent transportation and infrastructure,1,40,40
+Jbc9d8e5600490ae7,Optik,1,40,40
+Jc7ed29b662b334b8,Sustainable Energy Technologies and Assessments,1,40,40
+Jdbd72722a2601347,UNC Charlotte electronic theses and dissertations,1,40,40
+J988e28c0aa3c8191,Ad Hoc Networks,1,36,36
+Jc7aa9aac5c493903,Applied Energy,1,36,36
+Ja4e5d0d7f0a6ef4b,Archives of Computational Methods in Engineering,1,36,36
+Jb5bf3fbe15071e54,Comprehensive Reviews in Food Science and Food Safety,1,36,36
+Jfda1d5dae0a08b7c,Computers & Industrial Engineering,1,36,36
+J7e10f3cff8fad888,Computers and Electronics in Agriculture,1,36,36
+Jf9437c04c7769a6a,Digital Communications and Networks,1,36,36
+J330b4d26b1656429,IEEE Conference on Business Informatics,1,36,36
+J0c7d9abb5b87e5b9,IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS),1,36,36
+Jd96efc0e30e752a0,IEEE International Conference on Fuzzy Systems (FUZZ-IEEE),1,36,36
+Jef7648f67a42d444,IEEE International Symposium on Industrial Electronics (ISIE),1,36,36
+J0be79e5a23d62351,IEEE Network,1,36,36
+J1392c9cb88a3bb03,IEEE Systems Journal,1,36,36
+J11ca0e8b0dbbef0c,IEEE Transactions on Cybernetics,1,36,36
+J76da86f099182cd9,IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW),1,36,36
+J62676f1892f03074,IET Circuits Devices & Systems,1,36,36
+Jaa9d9e0031219d00,IET Communications,1,36,36
+Jae94276713379e8e,IETE Technical Review,1,36,36
+Je57caefe9a0ef4cd,"International Conference on Advances in Computing, Communications and Informatics (ICACCI)",1,36,36
+J83e728b13a1ba32e,International Conference on Intelligent and Advanced Systems,1,36,36
+J407a5c8b2bee7ea1,"International Conference on Modeling, Simulation, and Applied Optimization",1,36,36
+J15ced60e5219bd32,International Istanbul Smart Grids and Cities Congress and Fair (ICSG),1,36,36
+J98f44495f1ac5912,International Journal of Environmental Research and Public Health,1,36,36
+J8fbd8f3b9950f081,International Journal of Software Engineering and Its Applications,1,36,36
+J653ca71b18252a72,Journal of Innovative Image Processing,1,36,36
+Jfa4ed21415af6b67,Journal of Parallel and Distributed Computing,1,36,36
+J4dd56c8387a5dfb8,Mathematical Problems in Engineering,1,36,36
+Jae38c709ec1db1ed,Nature Medicine,1,36,36
+Jcc7ce65da4a12a36,Neural Networks,1,36,36
+J5219a10c288ff8d1,Procedia Engineering,1,36,36
+Jf0b08e8ad90db5ec,RePEc: Research Papers in Economics,1,36,36
+Jf77c28bc98f0a299,Structural Health Monitoring,1,36,36
+J7fefe903d7e6c5fa,Symposium on Applications and the Internet Workshops (SAINT Workshops),1,36,36
+J0b349c79e44d2b99,Transportation,1,36,36
+Jd5cd33794f3e531d,Transportation Research Part D Transport and Environment,1,36,36
+J0a38befd4dca3452,Transportation Research Part F Traffic Psychology and Behaviour,1,36,36
+J94e9816cd61a5134,Travel Behaviour and Society,1,36,36
+J3d80aa2bd4a69c97,WASE International Conference on Information Engineering,1,36,36
+J670f86e6e81d0484,Journal of Traffic and Transportation Engineering (English Edition),2,35,35
+J19ca00297bdbfcdf,IAPR International Conference on Document Analysis and Recognition (ICDAR),3,32,34
+J3a45acce4d32f221,International Journal of Computer Applications,3,34,34
+Jedbb759c422a9156,INTERNATIONAL JOURNAL ENGINEERING AND APPLIED TECHNOLOGY (IJEAT),2,33,34
+J91f9e026056983f2,IEEE Transactions on Vehicular Technology,2,33,33
+Ja70f62c87b1cd0ac,IEEE International Conference on Internet of Things and Intelligence Systems (IoTaIS),1,33,33
+J9358125cfee32e9e,IEEE International WIE Conference on Electrical and Computer Engineering,1,33,33
+J7de14ed96fcfc795,"International Conference on Innovative Computing, Intelligent Communication and Smart Electrical Systems (ICSES)",1,33,33
+J9055c38dfba438a1,International Conference on Research in Computational Intelligence and Communication Networks (ICRCICN),1,33,33
+Jc098a653cf6e1f88,International Journal of Computer Vision,1,33,33
+J82afbb40fd792544,Journal of Physics Conference Series,1,33,33
+Jf1f207655c1eb388,Jurnal Intelek,1,33,33
+Jfd999b3c20d70cb7,Proceedings - IEEE International Conference on Robotics and Automation/Proceedings,1,33,33
+J636d70822d55ad68,Wireless Communications and Mobile Computing,1,33,33
+Jfbaa312d77a6f8fb,Chinese Automation Congress,2,32,32
+J166e1e66ef2bf15c,"International Conference on Technological Advances in Electrical, Electronics and Computer Engineering",2,32,32
+J72767b62c002ce74,Internet of Things,2,30,31
+Jcdf21fdc2514a07f,IEEE International Conference on Computer Sciences and Information Technologies (CSIT),2,30,30
+J3d703cd35acfb809,International Conference on Pervasive Computing and Social Networking (ICPCSN),2,30,30
+J9144584db515299d,Transportation Research Part C Emerging Technologies,2,29,30
+J86969c2ec32bc55f,AIAA AVIATION Forum,1,30,30
+Jb3fc6e189e4a5c75,"IEEE Information Technology, Networking, Electronic and Automation Control Conference (ITNEC)",1,30,30
+Ja50d88ed1831b18d,IEEE International Conference on ICT in Business Industry & Government (ICTBIG),1,30,30
+Jd73cd73a1b44abde,"IEEE International Conference on Networking, Sensing and Control (ICNSC)",1,30,30
+Ja04e6b8f0def0baf,"International Conference on Automation, Computing and Renewable Systems (ICACRS)",1,30,30
+J407314048edf60f8,"International Conference on Circuit, Power and Computing Technologies",1,30,30
+J7b4783153c94f6fb,"International Conference on Computer, Control, Informatics and its Applications",1,30,30
+J87935cfe8f8d82ca,"International Conference on Information Technology, Computer, and Electrical Engineering",1,30,30
+J86a1017a23313aed,International Conference on IoT Based Control Networks and Intelligent Systems (ICICNIS),1,30,30
+Jfcfb5f9afad7ddad,International Conference on Mobile Networks and Wireless Communications (ICMNWC),1,30,30
+J5848868da94626ab,"International Conference on Recent Trends in Microelectronics, Automation, Computing and Communications Systems (ICMACC)",1,30,30
+J2058ae9c6c064984,International Informatics and Software Engineering Conference (IISEC),1,30,30
+Jbbde714b45722693,International Journal of Innovative Technology and Exploring Engineering,1,30,30
+Jbcbcda7ea3883227,International Journal of Intelligent Systems Technologies and Applications,1,30,30
+J9a98dc90b9e5bdac,International Journal of Recent Trends in Engineering and Research,1,30,30
+Jf44fc87dc704702a,"Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",1,30,30
+J88f0e7c28186a165,SN Applied Sciences,1,30,30
+Jb9586069c5eba70e,TU/e Research Portal,1,30,30
+J2629adbb032152f5,IEEE SoutheastCon,2,28,29
+J5c8eaf2b03f6f520,Proceedings of the sliit international conference on engineering and technology,2,28,29
+Jcec69a94ca1298b8,"International Conference on Networking, Embedded and Wireless Systems (ICNEWS)",2,28,28
+J3f5695288f0669b3,World Conference on Communication & Computing (WCONF),2,28,28
+Jcc2490efcd584c77,ACM Computing Surveys,1,28,28
+J79ef56dbdce9a02b,ACM SIGOPS Symposium on Operating Systems Principles (SOSP),1,28,28
+J59794be12dc81dec,Building and Environment,1,28,28
+J420b0e1814a463b1,Iberian Conference on Information Systems and Technologies (CISTI),1,28,28
+J60b7adf834d10aad,IEEE Communications Surveys & Tutorials,1,28,28
+Jc36734fc91904a90,IEEE International Conference on High Performance Computing and Communications; IEEE International Conference on Smart City; IEEE International Conference on Data Science and Systems (HPCC/SmartCity/DSS),1,28,28
+J000e49cd3745aee5,IEEE Journal on Selected Areas in Communications,1,28,28
+Jabf2e096ada2cd33,IEEE Transactions on Computers,1,28,28
+Jb6a63dc9371ea3b3,IEEE Transactions on Industrial Informatics,1,28,28
+Jd45a7c8841e57f85,IEEE Transactions on Systems Man and Cybernetics - Part A Systems and Humans,1,28,28
+J0f2e37cd5ab7bf66,International Conference on Peer-to-Peer Computing,1,28,28
+J0596f2200b9887d2,International Conference on Pervasive Computing and Applications (ICPCA),1,28,28
+J389bebdc1c7fbe07,Journal of Internet Services and Applications,1,28,28
+J69140cd6cefc0008,Journal of Materials Processing Technology,1,28,28
+Jd719b8f38a7f1474,Mobile Networks and Applications,1,28,28
+Jdaf90c2bb40c849b,Peer-to-Peer Networking and Applications,1,28,28
+J1707107becfcba4b,Structural and Multidisciplinary Optimization,1,28,28
+Jf33f6cbf60aabb1d,International Conference on Intelligent Technologies (CONIT),2,26,27
+J92f046184c383640,Brazilian Symposium on Computing System Engineering (SBESC),1,27,27
+J2cf24bda03966acc,Electric Power Systems Research,1,27,27
+J82d9a05c84b08774,IEEE Electromagnetic Compatibility Magazine,1,27,27
+J2f52dc60319434ff,IEEE MTT-S International Microwave Symposium digest,1,27,27
+J73a2516b25144e31,IEEE Transactions on Electromagnetic Compatibility,1,27,27
+J58537c0604efc0c0,IEEE Transactions on Intelligent Vehicles,1,27,27
+Jac5db0b97fb127c9,IETE Journal of Research,1,27,27
+Jeb92cc52a766c500,Integration,1,27,27
+J53682c4c2cab0ef9,"International Conference on Recent Trends on Electronics, Information, Communication & Technology (RTEICT)",1,27,27
+Ja6603a8541118437,Journal of Telecommunication Electronic and Computer Engineering (JTEC),1,27,27
+J9f1f4f3362e7cb8b,Microelectronics Journal,1,27,27
+J7da1f36ba9c44d5d,"PhD Minisymposium of the Budapest University of Technology and Economics, Department of Artificial Intelligence and Systems Engineering",1,27,27
+Jf36fd4e9f5d65088,Proceedings of the IRE,1,27,27
+J6112d48f16a70c3c,Seminar on Power Electronics and Control (SEPOC),1,27,27
+Jeae8ca47b0bb4769,The International Journal of Advanced Manufacturing Technology,1,27,27
+J5e94adda559def5b,Transactions of the American Institute of Electrical Engineers,1,27,27
+J86665267c1246df3,CRC Press eBooks,2,25,26
+Jb145de989edaea18,International Conference on Emerging Trends in Information Technology and Engineering (ICETITE),2,24,24
+J32000473b660502b,Lecture notes on data engineering and communications technologies,2,23,24
+J6c2f64e8bdf28f4d,International Conference on Machine Learning,2,21,23
+J16f3a9d2c796216b,International Journal of Engineering Trends and Technology,2,22,23
+J27318875adccbd51,Annual Conference on New Trends in Information & Communications Technology Applications (NTICT),1,22,22
+Jdbe42cc09c16704a,Array,1,22,22
+J53056734517f4114,Computer Vision and Image Understanding,1,22,22
+J97c7b4f4bbc590c8,International Conference on Computational Approach in Smart Systems Design and Applications (ICASSDA),1,22,22
+Jd5eb9b15658e002c,International Conference on Computer and Applications (ICCA),1,22,22
+J19f32151df11b2eb,International Conference on Digital Signal Processing and its Applications (DSPA),1,22,22
+Jd5a0ce755fed37e8,"International Conference on Electronics, Computer and Computation",1,22,22
+J0bf7635f08af70d0,International Conference on Science Technology Engineering and Mathematics (ICONSTEM),1,22,22
+J1406f690d1db5814,Journal of Cleaner Production,1,22,22
+J5de053b0070c1d27,Journal of Visual Communication and Image Representation,1,22,22
+Jfdfa6ebbd87749b5,Physica A Statistical Mechanics and its Applications,1,22,22
+Jf41ddb933da4b8ad,Robotics and Autonomous Systems,1,22,22
+J177d09213276e1f8,RSI International Conference on Robotics and Mechatronics (ICRoM),1,22,22
+Jbbcfe0f29b396913,"SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)",1,22,22
+J16d35b0f3185cb93,Transportmetrica A Transport Science,1,22,22
+J2a4664838ebe9f06,IEEE Sensors Journal,2,19,21
+Jc1fa26659ab91273,International Conference on Communications and Signal Processing (ICCSP),2,21,21
+J709ab13b3dd1a15d,International Conference on Consumer Electronics,2,21,21
+Jee3170d06527503f,Technologies,2,20,21
+Jc95b1149bdcc22bd,Asian Conference on Artificial Intelligence Technology (ACAIT),1,21,21
+Jf7cd0e80ffe4bb06,IEEE Guwahati Subsection Conference (GCON),1,21,21
+Jd3d2413bc0abcf36,IEEE International Conference on Communication Systems and Network Technologies (CSNT),1,21,21
+J594cf78414e04342,"IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT)",1,21,21
+Jbeb6ee83cf086550,IEEE International Conference on Fog and Edge Computing (ICFEC),1,21,21
+J50cd109491510e46,IEEE International Conference on Information Systems and Computer Aided Education (ICISCAE),1,21,21
+Jf657aaa6822e10d4,"IEEE International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)",1,21,21
+J8f1df542ba5a14fd,IEEE Transactions on Consumer Electronics,1,21,21
+J7853da23620aa825,IEEE Transportation Electrification Conference and Expo,1,21,21
+J241997695fa4d4d0,"International Conference on Advancements in Power, Communication and Intelligent Systems (APCI)",1,21,21
+J76a84aa9f6de498b,"International Conference on Advances in Electrical, Electronics and Computational Intelligence (ICAEECI)",1,21,21
+J1e640874b1b4801f,International Conference on Computing for Sustainable Global Development,1,21,21
+Ja01263a80bc609ea,"International Conference on Electronics, Communication and Signal Processing (ICECSP)",1,21,21
+J19e51542fefab52a,International Conference on Emerging Smart Computing and Informatics (ESCI),1,21,21
+Jb60150169c908107,International Conference on Innovations and Challenges in Emerging Technologies (ICICET),1,21,21
+J147db8eec5637b0a,International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV),1,21,21
+J1d24e37d6b98a327,International Conference on Inventive Research in Computing Applications (ICIRCA),1,21,21
+Jee31adcc07d4daa9,International Conference on Inventive Systems and Control (ICISC),1,21,21
+Jb4adf0dc9819c7ac,International Conference on Trends in Electronics and Informatics (ICOEI),1,21,21
+Jdb743788d334343d,International Conference on Trends in Engineering Systems and Technologies (ICTEST),1,21,21
+Jdc42fa264dd3fd1a,Engineering Technology & Applied Science Research,2,20,20
+Je1e4ec6eba667243,International Conference on Advanced Computing and Communication Systems (ICACCS),2,20,20
+J03fbb294b6d2d30a,"International Conference on Advances in Computing, Communication and Networking (ICAC2N)",2,20,20
+Jf3e97749d787d9fd,IEEE International Symposium in Robotics and Manufacturing Automation (ROMA),2,18,19
+J2ebc8801486e964e,International Conference on Cyber-Enabled Distributed Computing and Knowledge Discovery (CyberC),2,19,19
+Ja5fa6f189d83085e,International Conference on Information and Communication Technology for the Muslim World (ICT4M),2,19,19
+J8adf8afe87f2ef8a,Communications of the ACM,1,19,19
+Jcc5b0d1550e558ae,"International Conference on Computing, Communication and Applications (ICCCA)",1,19,19
+Jedb0430bb7619a6c,International Conference on Convergence to Digital World - Quo Vadis (ICCDW),1,19,19
+Jed77dcb6e52b7423,International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS),1,19,19
+J6c392b72d4cfb7e5,International Conference on System of Systems Engineering,1,19,19
+J72767b62c002ce74,Internet of things,1,19,19
+Ja2894259b096008b,Journal of Internet Services and Information Security,1,19,19
+Jaa459c50f963899c,Korean Institute of Smart Media,1,19,19
+J15a01c3a095bef5e,Pattern Recognition,1,19,19
+Jb76fc965bd852c90,Texts in computer science,1,19,19
+Jaf4126bab6f94318,Advanced Sciences and Technology Journal.,2,18,18
+J6b2522b67a59e9af,Annals of DAAAM for ... & proceedings of the ... International DAAAM Symposium,1,18,18
+Jb23ccc1e443ed07b,IEEE Annual International Computer Software and Applications Conference (COMPSAC),1,18,18
+J059527066a15b3dd,IEEE Transactions on Network and Service Management,1,18,18
+J48f7c57b7a8319a7,International Conference on Informatics and Computational Sciences (ICICoS),1,18,18
+J0d833b8308acf215,International Journal of Cloud Computing,1,18,18
+J4e482c5b9f5996c5,Journal of Urban Planning and Development,1,18,18
+J700439662c00e0f9,RonPub -- Research Online Publishing (RonPub UG),1,18,18
+J258635177fb4f2db,IEEE International Smart Cities Conference (ISC2),2,17,17
+Jcbfcce269d30e359,"IEEE International Conference on Electronics, Circuits and Systems (ICECS)",1,17,17
+J6a999c549dcf52dc,IEEE International Conference on Robotics and Biomimetics (ROBIO),1,17,17
+J5d00a39f69dbb52d,IEEE International Conference on Software Engineering and Service Science (ICSESS),1,17,17
+Jce9d9ff25f74d4d6,IEEE World AI IoT Congress (AIIoT),1,17,17
+J59e083b25ae5b59d,IEEE World Symposium on Applied Machine Intelligence and Informatics (SAMI),1,17,17
+J5ed511389b504f74,International Conference on Developments in eSystems Engineering (DeSE),1,17,17
+Jc17e9696dd531a19,"International Conference on Electrical, Communication, and Computer Engineering (ICECCE)",1,17,17
+Jfa2e665bf193db7c,International Conference on Inventive Computation Technologies (ICICT),1,17,17
+J8f20eac0e0317c91,"International Conference on Multimedia Processing, Communication & Information Technology (MPCIT)",1,17,17
+Jd904cb44c785cc8a,International Conference on Robots & Intelligent System,1,17,17
+J09f56a77a6f678f8,Journal of Energy Storage,1,17,17
+J6fda43244815853a,Journal of Environmental Psychology,1,17,17
+Ja1c2064c005bae4c,"International Conference on Computing, Communication and Networking Technologies (ICCCNT)",2,16,16
+Jd772e58016a6adb3,"International Conference on Power, Instrumentation, Energy and Control (PIECON)",2,16,16
+Jdd90c2639d5b4ddc,Computer Science Review,1,16,16
+J8ba727012a352288,International Journal of Sensor Networks,1,16,16
+Jf8293395ca44ae93,Journal of Real-Time Image Processing,1,16,16
+Jbf1b647209d1f16d,Signal Image and Video Processing,1,16,16
+J1952203b6aba37e1,TELKOMNIKA (Telecommunication Computing Electronics and Control),1,16,16
+J595867fb34015bcb,"International Conference on Software, Telecommunications and Computer Networks (SoftCOM)",2,15,15
+J59c779c57337f2b3,ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE),1,15,15
+J55a84031068e9397,Advanced technologies and societal change,1,15,15
+J7a7b4afb565f25d6,Canadian Conference on Computer and Robot Vision,1,15,15
+J7529f835650000ce,Conference proceedings - Canadian Conference on Electrical and Computer Engineering,1,15,15
+J2ed1efd2e6745b47,"Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",1,15,15
+Jd5f6d542a1922158,Environments,1,15,15
+Jaa183083d4e877b1,IEEE Conference on Decision and Control (CDC),1,15,15
+J9d038b9fa1439765,IEEE International Conference on Cloud Computing in Emerging Markets (CCEM),1,15,15
+Jafb76d16d5aa966e,IEEE Mediterranean Electrotechnical Conference (MELECON),1,15,15
+Jfdc7afc2ec7f9de5,IEEE Transactions on Geoscience and Remote Sensing,1,15,15
+J40bec6ce4c35fc78,"International Conference on Circuits, Controls and Communications (CCUBE)",1,15,15
+J04ae80e6b9eed1bb,"Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT & NCON)",1,15,15
+Jade76f97bd257d00,Journal of Business Research,1,15,15
+Jf0d5b6e12e0cef2f,Journal of Machine Learning Research,1,15,15
+J0c11d707e346daa2,Machine Intelligence Research,1,15,15
+J4ee9b49c6390a11e,Machine Vision and Applications,1,15,15
+J614c4e3e77d89a24,PLoS ONE,1,15,15
+J2a6c691069c61698,The MIT Press eBooks,1,15,15
+J52098e55ef28b685,Urban computing,1,15,15
+J710944258c14c8f2,International Conference on Information and Communication Systems (ICICS),2,14,14
+Ja6e77c507575ab94,AppliedMath,1,13,13
+Jea8b9a876b31529e,Geodesy and Cartography,1,13,13
+J50e3b74fc76d7256,IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS),1,13,13
+Jff618bacea04cd40,IEEE International Conference on Computer Vision Workshops,1,13,13
+J06fb3b5bee36935c,"IEEE International Conference on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment, and Management (HNICEM)",1,13,13
+J9e59db502669b62d,"International Conference ICT for Digital, Smart and Sustainable Development",1,13,13
+J5375a8f1d7bce069,International Conference on Information Technology and Computing (ICITCOM),1,13,13
+J272befa9604f8b0d,International journal of intelligent engineering and systems,1,13,13
+J1ae494636a5b60d6,International Journal of Interactive Mobile Technologies (iJIM),1,13,13
+Jed7a1ef274f3228c,Journal of Advanced Transportation,1,13,13
+J3f7df7cbf5d5e8a4,Jurnal Teknologi Informasi Universitas Lambung Mangkurat (JTIULM),1,13,13
+Jbd40e4de625d48dd,"Smart sensors, measurement and instrumentation",1,13,13
+Jbb4b29d280f3276b,Statistics Optimization & Information Computing,1,13,13
+J8abbc263f0e629b2,The Science of The Total Environment,1,13,13
+J1a15ba8741533680,ACM SIGSAC Conference on Computer and Communications Security (CCS),1,11,11
+Ja396f70e82bfdd36,Asia-Pacific Conference on Communications (APCC),1,11,11
+J5f48b81bc0d0de28,IEEE International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan),1,11,11
+Jef92a9ec8287431c,"IEEE International Conference on Sensing, Communication, and Networking (SECON)",1,11,11
+J919e7ba92aea41f0,"IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)",1,11,11
+J9c2fa687697c96df,IEEE International Symposium on Signal Processing and Information Technology (ISSPIT),1,11,11
+J8a5cc12d2bc2b2cd,IEEE Transactions on Smart Grid,1,11,11
+Jd67fe774c1392cca,IEEE World Forum on Internet of Things (WF-IoT),1,11,11
+J9051a846cab7ae44,International Conference Inventive Material Science Applications,1,11,11
+Je2e2831cae174261,International Conference on Computational Intelligence Approaches and Applications (ICCIAA),1,11,11
+J5e887837e3a94400,"International Conference on Control, Electronics, Renewable Energy and Communications (ICCEREC)",1,11,11
+Jde3311cb6bbb3bd4,International Conference on Energy Systems and Applications,1,11,11
+J8fb6f28c9dc4cda2,"International Conference on IoT, Communication and Automation Technology (ICICAT)",1,11,11
+J1f1fc58f641bf69f,International Journal For Multidisciplinary Research,1,11,11
+J48273996bd20ae01,International Journal on Information and Communication Technology (IJoICT),1,11,11
+Jaf5ed835582af636,Journal of Intelligent Transportation Systems,1,11,11
+Jc61b581c73dafbbf,Journal Port Science Research,1,11,11
+Jb1d0106710eb6ef0,Learning and Technology Conference (L&T),1,11,11
+J699e1ed5eafa32f3,"Research, Invention, and Innovation Congress: Innovative Electricals and Electronics (RI2C)",1,11,11
+J23c35f7bf99da85e,Smart City Symposium Prague (SCSP),1,11,11
+Jff66e79a460eab49,Computers & Security,1,10,10
+Jb05f3b2e154755db,First Monday,1,10,10
+J55c33ca5e830499d,"IEEE International Conference on Informatics, IoT, and Enabling Technologies (ICIoT)",1,10,10
+J01abfd4ca4a8e8ab,IEEE Transactions on Mobile Computing,1,10,10
+Jec976e439a16b634,International Conference on Advances in Computer Engineering and Applications,1,10,10
+J4a7f44228e8f0faa,International Conference on Circuits and Systems in Digital Enterprise Technology (ICCSDET),1,10,10
+J40d0c93c086be959,"International Conference on Computer, Control, Electrical, and Electronics Engineering (ICCCEEE)",1,10,10
+Jbd965970893da705,International Journal of Machine Learning and Cybernetics,1,10,10
+J94b27aa7f2e28f33,International Research Journal on Advanced Engineering Hub (IRJAEH),1,10,10
+Jfca04dc14e6d0b34,"Smart innovation, systems and technologies",1,10,10
+Jc4092ef5e4fdd1ba,SN Computer Science,1,10,10
+J256390002bec0dd6,Advances in Mechanical Engineering,1,9,9
+Jfd8b7aad57777f01,IEEE Annual Computing and Communication Workshop and Conference (CCWC),1,9,9
+Je5c9b35a1a9770cd,IEEE India Conference,1,9,9
+Jc7ebfb132be83bf9,IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI),1,9,9
+J896a9acade2d660f,IEEE International Power and Renewable Energy Conference (IPRECON),1,9,9
+Je9f94be37910ac74,"IEEE Uttar Pradesh Section International Conference on Electrical, Electronics and Computer Engineering (UPCON)",1,9,9
+J301a31ffd4557812,International Conference for Emerging Technology (INCET),1,9,9
+J5f44f9c2f83adf46,"International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies (CE2CT)",1,9,9
+Jffa1203de695c893,"International Conference on Electronics, Computers and Artificial Intelligence (ECAI)",1,9,9
+Jccaca081bc93e701,International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT),1,9,9
+J396fc982f5669a29,"International Conference on Power, Energy, Control and Transmission Systems (ICPECTS)",1,9,9
+J45d83d52e0fd8755,International Conference on Smart Computing and Communications (ICSCC),1,9,9
+Jeddf0be020290aba,"International Conference on Smart Technologies, Communication and Robotics (STCR)",1,9,9
+J3a4384ae8101fc8d,International Conference on Visual Analytics and Data Visualization (ICVADV),1,9,9
+J0d8393353b733173,International Journal of Computer Sciences and Engineering,1,9,9
+Jd7ab40c420511518,International Journal of Intelligent Computing and Cybernetics,1,9,9
+Jba4532816ed9e1ef,IOP Conference Series Earth and Environmental Science,1,9,9
+J68355c4c73e803b8,Journal of Emerging Technologies and Innovative Research,1,9,9
+J4be03aa513ca9b3b,Pattern Recognition Letters,1,9,9
+J00f3565c8e739502,RIVF International Conference on Computing and Communication Technologies (RIVF),1,9,9
+J73916714715baf09,Transactions on Emerging Telecommunications Technologies,1,9,9
+J4b8711a9873f13bb,Transport and Telecommunication Journal,1,9,9
+J0b848afbfcd06da7,Trends in Industrial Measurement and Automation (TIMA),1,9,9
+Je4ae1f6ded12d9fa,"World Academy of Science, Engineering and Technology, International Journal of Computer and Information Engineering",1,9,9
+J1ba71009ae9a0077,Algorithms,1,8,8
+J503a15b6548e025c,Applied Computational Intelligence and Soft Computing,1,8,8
+Jb640528f0924e74a,Bulletin of Electrical Engineering and Informatics,1,8,8
+J5ffb001624864fbb,European Transport Research Review,1,8,8
+J7e9cc4b80c1ae5b3,"IEEE Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON)",1,8,8
+J7ebf1faeaf2e26af,International Conference on Cyberspace Innovation of Advanced Technologies (CIAT),1,8,8
+J452e1942a8e3ee02,International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE),1,8,8
+J57546b0550a83fb5,"International Conference on Electronics, Communications and Control",1,8,8
+J3eb4c27ab3d721a0,International Conference on Opto-Electronics and Applied Optics (Optronix),1,8,8
+J84bdb3f89c4a0987,International Conference On Smart Technologies For Smart Nation (SmartTechCon),1,8,8
+Ja64418ba945fd954,International Journal of Intelligent Transportation Systems Research,1,8,8
+J80430f9b82ca5505,Journal of Southwest Jiaotong University,1,8,8
+Jda5ddcae5b9495c4,Lecture notes in computational vision and biomechanics,1,8,8
+J844ee73c546421b8,Springer geography,1,8,8
+Jd976423b981d9fc6,IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET),1,7,7
+Ja1ec7d6e2e6738ff,International Conference for Internet Technology and Secured Transactions,1,7,7
+Jaf003523539d5607,"International Conference on Computer Science, Engineering and Applications (ICCSEA)",1,7,7
+Jb89ccafad33c6ccc,International Conference on Distributed Computing and Networking (ICDCN),1,7,7
+Jbbf86688688e70c4,"International Conference on Electrical, Control and Instrumentation Engineering (ICECIE)",1,7,7
+J84ecc65f70624954,Sensors Networks Smart and Emerging Technologies (SENSET),1,7,7
+Jb1a798375ca9087c,"Asia-Pacific Conference on Image Processing, Electronics and Computers (IPEC)",1,6,6
+J71bfcbe5c81ce367,Chapman & Hall/CRC eBooks,1,6,6
+Jbe67142f9628880c,International Conference on Automatic Control and Dynamic Optimization Techniques,1,6,6
+J6176e314ec93f63a,International Journal of Advance Engineering and Research Development,1,6,6
+J9ea4bfb374717691,International Journal of Computational Vision and Robotics,1,6,6
+J95fe0c190bac4922,"IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",1,5,5
+Jb751a1b8ee50a1d7,IEEE Wireless Communications and Networking Conference,1,5,5
+J123b97dcde0cb9e0,IEEE Wireless Communications and Networking Conference Workshops (WCNCW),1,5,5
+J8d4b080f59574647,Jisuanji fangzhen,1,5,5
+J2909d06709a9da6c,Microcomputer applications,1,5,5
+J91024a555b452aaa,Annual Conference of the IEEE Industrial Electronics Society (IECON),1,4,4
+J73ff8521b083a963,Heliyon,1,4,4
+J1dcf1102bf2c5111,International Journal of Scientific Engineering and Research,1,4,4
+Jc3831542b2d62d7d,International Journal of Transport Development and Integration,1,2,2
+J7a85305458debf7d,International Research Journal on Advanced Science Hub,1,2,2
+J99f0e1c3c09a7630,Journal of System and Management Sciences,1,2,2
+J75499012d4aa4693,International Journal of Computer Science and Engineering,1,0,0
